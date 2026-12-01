@@ -9,7 +9,7 @@ export default function profile() {
       <Text style={styles.subtitle}>สาขาวิชา เทคโนโลยีสารสนเทศ</Text>
       <Text style={styles.subtitle}>ความสามารถพิเศษ</Text>
       <Text style={styles.subtitle}>1.ทำเตี๋ยวกินเองได้</Text>
-      <Text style={styles.subtitle}>2.ทำเตี๋ยวกินเองได้</Text>
+      <Text style={styles.subtitle}>2.อาบน้ำ2รอบต่อวัน</Text>
     </View>
   )
 }
