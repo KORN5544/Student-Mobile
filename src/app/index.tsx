@@ -13,6 +13,7 @@ export default function index() {
       <Link href="/students" style={styles.link}>5.Students</Link>
       <Link href="/profile" style={styles.link}>6.Profile</Link>
       <Link href="/calc" style={styles.link}>7.Calculator</Link>
+      <Link href="/recipes" style={styles.link}>8.Recipes</Link>
     </View>
   )
 }
